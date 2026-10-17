@@ -4,8 +4,6 @@
 
 # Hey, I'm Wisp.
 
-### I build thoughtful software for photographs, self-hosted workflows, and the web.
-
 Independent developer based in Thailand. I like small tools with a clear job,
 calm interfaces, and infrastructure you can actually own.
 
@@ -27,35 +25,26 @@ more personal.
 - Focused interfaces that stay out of the way.
 - Useful integrations between existing tools and services.
 
-## Selected work
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Immich Contact Sheet**](https://github.com/wispdevon/immich-contact) | Turns an Immich album into a composed, previewable contact sheet with full-frame, filmic, and classic grid layouts. | TypeScript, Express, Sharp, Docker |
-| [**Sharply Search**](https://github.com/wispdevon/sharplysearch) | Puts a live photography gear reference behind one Wayland keyboard shortcut, with fuzzy search and copy-ready specifications. | Bash, Wofi, `jq`, Sharply API |
-| [**Strider**](https://github.com/wispdevon/strider) | A collaborative Kanban workspace with passkeys, invites, assignments, subtasks, and a Hall of Fame for finished work. | Next.js, React, TypeScript, SQLite |
-| [**Sharply**](https://github.com/wispdevon/sharply) | A modern, crowd-sourced photography gear database with search, reviews, profiles, and editorial content. | Web application, photography data |
-
 ## Working with
+<div align="center">  
+<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" /></a>  
+<a href="https://mariadb.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mariadb.png" alt="Maria DB" height="50" /></a>  
+<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
+<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
+<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
+<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
+<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
+<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
+<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/csharp-original.svg" alt="C#" height="50" /></a>  
+<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
+<a href="https://flutter.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="50" /></a>  
+<a href="https://opencv.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" alt="OpenCV" height="50" /></a>  
+<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
+<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
+</div>
 
-```text
-TypeScript / JavaScript     Next.js / React / Node.js
-SQLite / data modeling     Docker / Linux / self-hosting
-Bash / desktop tooling     APIs / integrations / automation
-```
 
 I choose tools around the problem rather than collecting logos. Lately that
-usually means TypeScript for product work, SQLite for straightforward local
-ownership, Docker for repeatable deployment, and shell scripts for the useful
+usually means TypeScript in Next.js for product work refined with Tailwind CSS, SQLite for straightforward local
+ownership or MariaDB for long term installations, Docker for repeatable deployment, and scripting for the useful
 glue in between.
-
-## Elsewhere
-
-I build under [Devon Labs](https://devonlabs.space), share code here on GitHub,
-and keep the soundtrack running on [Last.fm](https://www.last.fm/user/wisp-).
-
-<div align="center">
-  <sub>Building useful things, one sharp edge at a time.</sub>
-  <br><br>
-  <a href="#readme-top">Back to top</a>
-</div>
