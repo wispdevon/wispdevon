@@ -9,6 +9,7 @@ calm interfaces, and infrastructure you can actually own.
 
 [![Website](https://img.shields.io/badge/Devon_Labs-Visit-111510?style=for-the-badge&labelColor=111510&color=d8ff4e)](https://devonlabs.space)
 [![GitHub](https://img.shields.io/badge/GitHub-wispdevon-111510?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wispdevon)
+[![GitLab](https://img.shields.io/badge/GitLab-wispd-111510?style=for-the-badge&logo=gitlab&logoColor=white&color=fc6d26)](https://gitlab.com/wispd)
 [![Last.fm](https://img.shields.io/badge/Last.fm-wisp--111510?style=for-the-badge&logo=lastdotfm&logoColor=white&color=d51007)](https://www.last.fm/user/wisp-)
 
 </div>
